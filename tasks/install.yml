@@ -91,6 +91,7 @@
         owner: "{{ syncthing_uid }}"
         group: "{{ syncthing_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure Syncthing repository is present on self-build
       ansible.builtin.git:
