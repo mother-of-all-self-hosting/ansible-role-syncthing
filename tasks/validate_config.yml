@@ -16,6 +16,8 @@
     - { "old": "syncthing_basicauth_htpasswds", "new": "syncthing_container_labels_traefik_middleware_basic_auth_users" }
     - { "old": "syncthing_http_header_content_permission_policy", "new": "syncthing_http_header_permissions_policy" }
     - { "old": "syncthing_container_image_force_pull", "new": "<removed> (the new community.docker.docker_image_pull module handles this natively)" }
+    - { "old": "syncthing_http_header_xss_protection", "new": "<removed> (deprecated; use syncthing_http_header_content_security_policy instead)" }
+    - { "old": "syncthing_floc_optout_enabled", "new": "<removed> (FLoC opt-out setting is obsolete)" }
 
 - name: Fail if required Syncthing settings not defined
   ansible.builtin.fail:
